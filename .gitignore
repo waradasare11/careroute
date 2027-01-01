@@ -12,3 +12,6 @@ android/**/build/
 
 .npm-cache/
 .playwright-cli/
+build/
+*.log
+.DS_Store
